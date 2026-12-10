@@ -1,0 +1,257 @@
+:root {
+  color-scheme: light;
+  --color-background: #f4f4f5;
+  --color-surface: #ffffff;
+  --color-text: #18181b;
+  --color-muted: #52525b;
+  --color-border: #e4e4e7;
+  --color-accent: #ea580c;
+  --color-accent-hover: #c2410c;
+  --shadow-card: 0 8px 24px rgba(24, 24, 27, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+.site-header {
+  min-height: 72px;
+  padding: 12px clamp(16px, 5vw, 64px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-header h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+
+.site-nav a {
+  color: var(--color-text);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: var(--color-accent);
+}
+
+.site-nav a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+.main-content {
+  width: min(1200px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 36px 0 64px;
+}
+
+#Calzados > ul,
+.otros-productos-list,
+.shorts-section > ul,
+.gorras > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 20px;
+  list-style: none;
+}
+
+#Calzados > ul > li,
+.otros-productos-list > li,
+.shorts-section > ul > li,
+.gorras > ul > li {
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+  padding: 18px;
+  list-style: none;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  box-shadow: var(--shadow-card);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+#Calzados > ul > li:hover,
+.otros-productos-list > li:hover,
+.shorts-section > ul > li:hover,
+.gorras > ul > li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(24, 24, 27, 0.1);
+}
+
+h2 {
+  margin-bottom: 14px;
+  color: var(--color-text);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.shorts > h3,
+.Gorras > h3 {
+  margin-bottom: 14px;
+  color: var(--color-text);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+#Calzados img,
+.otros-productos-list img,
+.shorts-section img,
+.gorras img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  margin-bottom: 16px;
+  padding: 8px;
+  object-fit: contain;
+  background-color: var(--color-background);
+  border-radius: 10px;
+}
+
+.price {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 6px 10px;
+  color: var(--color-accent-hover);
+  background-color: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 700;
+  font-style: normal;
+  text-shadow: none;
+}
+
+.description {
+  margin-top: 0;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+#Otros-Productos {
+  margin-top: 48px;
+}
+
+h3 {
+  margin-bottom: 18px;
+  color: var(--color-text);
+  font-size: 1.5rem;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+
+.gorras > h2 {
+  margin-bottom: 18px;
+  font-size: 1.5rem;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+
+#Otros-Productos .otros-productos-list + .otros-productos-list {
+  margin-top: 20px;
+}
+
+.shipping-info {
+  margin-top: 48px;
+  padding: 24px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+}
+
+.shipping-info h3 {
+  margin-bottom: 8px;
+}
+
+.shipping-info p {
+  color: var(--color-muted);
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .site-nav {
+    gap: 10px 20px;
+  }
+
+  .main-content {
+    width: calc(100% - 28px);
+    padding-top: 24px;
+  }
+
+  #Calzados img,
+  .otros-productos-list img,
+  .shorts-section img,
+  .gorras img {
+    height: 200px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.search-container {
+  display: flex;
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid#ccc;
+  border-radius: 25px;
+  padding: 5px 10px;
+  width: 300px;
+}
+.search-container input {
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+
+}
+.search-container button {
+ border: none; 
+ background:none;
+  cursor: pointer;
+  font-size: 18px;
+  
+}
