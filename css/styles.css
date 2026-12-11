@@ -18,7 +18,11 @@
 
 body {
   min-width: 320px;
-  background-color: var(--color-background);
+  background: linear-gradient(
+    to bottom,
+    #0a1f44,
+    rgba(202, 129, 255, 0.2)
+  );
   color: var(--color-text);
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.5;
@@ -76,7 +80,8 @@ body {
 #Calzados > ul,
 .otros-productos-list,
 .shorts-section > ul,
-.gorras > ul {
+.gorras > ul,
+.section-femenino > ul {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
   gap: 20px;
@@ -86,7 +91,8 @@ body {
 #Calzados > ul > li,
 .otros-productos-list > li,
 .shorts-section > ul > li,
-.gorras > ul > li {
+.gorras > ul > li,
+.section-femenino > ul > li {
   min-width: 0;
   width: 100%;
   margin: 0;
@@ -102,7 +108,8 @@ body {
 #Calzados > ul > li:hover,
 .otros-productos-list > li:hover,
 .shorts-section > ul > li:hover,
-.gorras > ul > li:hover {
+.gorras > ul > li:hover,
+.section-femenino > ul > li:hover {
   transform: translateY(-3px);
   box-shadow: 0 14px 30px rgba(24, 24, 27, 0.1);
 }
@@ -116,7 +123,8 @@ h2 {
 }
 
 .shorts > h3,
-.Gorras > h3 {
+.Gorras > h3,
+.section-femenino > ul > li > h3 {
   margin-bottom: 14px;
   color: var(--color-text);
   font-size: 1.15rem;
@@ -127,7 +135,8 @@ h2 {
 #Calzados img,
 .otros-productos-list img,
 .shorts-section img,
-.gorras img {
+.gorras img,
+.section-femenino img {
   display: block;
   width: 100%;
   height: 220px;
@@ -136,6 +145,9 @@ h2 {
   object-fit: contain;
   background-color: var(--color-background);
   border-radius: 10px;
+
+
+ 
 }
 
 .price {
@@ -144,7 +156,7 @@ h2 {
   padding: 6px 10px;
   color: var(--color-accent-hover);
   background-color: #fff7ed;
-  border: 1px solid #fed7aa;
+  border: 1px solid #ccc;
   border-radius: 6px;
   font-size: 1rem;
   font-weight: 700;
@@ -171,7 +183,8 @@ h3 {
   letter-spacing: -0.03em;
 }
 
-.gorras > h2 {
+.gorras > h2,
+.section-femenino > h2 {
   margin-bottom: 18px;
   font-size: 1.5rem;
   font-weight: 750;
@@ -218,7 +231,8 @@ h3 {
   #Calzados img,
   .otros-productos-list img,
   .shorts-section img,
-  .gorras img {
+  .gorras img,
+  .section-femenino img {
     height: 200px;
   }
 }
@@ -235,7 +249,7 @@ h3 {
   display: flex;
   align-items: center;
   background-color: rgb(255, 255, 255);
-  border: 1px solid#ccc;
+  border: 1px solid #ccc;
   border-radius: 25px;
   padding: 5px 10px;
   width: 300px;
@@ -255,3 +269,22 @@ h3 {
   font-size: 18px;
   
 }
+
+
+
+.section-femenino > ul > li {
+  background-color: rgba(202, 129, 255, 0.2);
+}
+
+.section-femenino img{
+
+   display: block;
+  width: 100%;
+  height: 220px;
+  margin-bottom: 16px;
+  padding: 8px;
+  object-fit: contain;
+  background-color: rgba(202, 129, 255, 0.);
+  border-radius: 10px;
+}
+
